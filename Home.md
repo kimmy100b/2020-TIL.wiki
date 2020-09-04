@@ -11,10 +11,12 @@
 
 ## JS
 
-- [자바스크립트 변수, 연산자, 타입](https://github.com/kimmy100b/TIL/blob/master/JS/20200829.md)
-- [자바스크립트 비교, 반복, 문자열](https://github.com/kimmy100b/TIL/blob/master/JS/20200830.md)
 - [자바스크립트 함수](https://github.com/kimmy100b/TIL/blob/master/JS/20200831.md)
+- [자바스크립트 비교, 반복, 문자열](https://github.com/kimmy100b/TIL/blob/master/JS/20200830.md)
+- [자바스크립트 변수, 연산자, 타입](https://github.com/kimmy100b/TIL/blob/master/JS/20200829.md)
 
 ## TECH
+- [REST API가 뭔가요](https://github.com/kimmy100b/TIL/blob/master/Tech/20200903.md)
 - [API vs Library vs Framework](https://github.com/kimmy100b/TIL/blob/master/Tech/20200901.md)
+
 
