@@ -11,6 +11,7 @@ footer
 # Commit Type(유형)
 - post : 새 게시물을 추가
 - update : 기존 게시물의 내용을 수정
+- style : 기존 게시물의 스타일을 변경, <br>태그 추가, 소문자를 대문자로 바꾸기, 오타 등
 - delete : 기존 게시물을 삭제
 
 # Subject(제목)
